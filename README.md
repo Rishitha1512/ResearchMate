@@ -126,9 +126,8 @@ See [tests.md](tests.md) for the test cases and results.
 
 The application is deployed using Streamlit Community Cloud.
 
-**Live Application:** ADD_YOUR_STREAMLIT_APP_URL_HERE
+**Live Application:** https://researchmategit-erpt6vantusnfkkdvlwcu9.streamlit.app/
 
-**GitHub Repository:** ADD_YOUR_GITHUB_REPOSITORY_URL_HERE
 
 ## 🔐 API Key Security
 
